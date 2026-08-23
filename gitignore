@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Raw data files (heavy — the app only needs outputs/online_retail_clean.parquet)
+data/*.xlsx
+
+# Keep the cleaned parquet + sample CSV, ignore the rest of outputs if regenerated
+outputs/chart_images/
+outputs/*.html
+outputs/*.docx
+outputs/online_retail_clean_sample.csv
+
+# OS/editor junk
+.DS_Store
+.vscode/

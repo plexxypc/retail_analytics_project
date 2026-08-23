@@ -1,0 +1,92 @@
+[
+  {
+    "title": "KPI Summary",
+    "caption": "Snapshot of overall business scale across the full Dec 2009 - Dec 2011 window.",
+    "image": "00_KPI_Summary.png"
+  },
+  {
+    "title": "Monthly Revenue Trend",
+    "caption": "Revenue peaks each Oct-Nov (Christmas stock-up) then drops sharply in Dec-Feb; plan inventory and staffing ramp-up for September, not November.",
+    "image": "01_Monthly_Revenue_Trend.png"
+  },
+  {
+    "title": "Monthly Orders Trend",
+    "caption": "Order volume tracks revenue closely, confirming the Nov peak is driven by more orders, not just larger ones.",
+    "image": "02_Monthly_Orders_Trend.png"
+  },
+  {
+    "title": "Revenue by Country (Top 15)",
+    "caption": "The UK dominates so heavily that every other country is a rounding error by comparison - international is a long thin tail, not a second market yet.",
+    "image": "03_Revenue_by_Country__Top_15_.png"
+  },
+  {
+    "title": "Top 10 Countries by Sales",
+    "caption": "Ireland, the Netherlands, Germany and France form a clear second tier worth modest, targeted international marketing spend.",
+    "image": "04_Top_10_Countries_by_Sales.png"
+  },
+  {
+    "title": "Revenue Contribution by Country",
+    "caption": "The UK alone contributes roughly 85% of revenue; the remaining ~40 countries combined make up the other 15%.",
+    "image": "05_Revenue_Contribution_by_Country.png"
+  },
+  {
+    "title": "Revenue by Quarter",
+    "caption": "Q4 is consistently the strongest quarter both years, confirming a structural holiday-season pattern rather than a one-off.",
+    "image": "06_Revenue_by_Quarter.png"
+  },
+  {
+    "title": "Revenue by Weekday",
+    "caption": "Saturday revenue is effectively zero - the business does not trade or process orders on Saturdays, which should inform any weekend promo planning.",
+    "image": "07_Revenue_by_Weekday.png"
+  },
+  {
+    "title": "Revenue by Product (Top 15)",
+    "caption": "The Regency Cakestand 3 Tier is the single largest revenue line, worth roughly double most other top-15 products.",
+    "image": "08_Revenue_by_Product__Top_15_.png"
+  },
+  {
+    "title": "Best Selling Products (by Quantity)",
+    "caption": "Note: two of the top-quantity items owe most of their volume to a single bulk order that was later cancelled - see the Anomalies section before reordering stock on this basis.",
+    "image": "09_Best_Selling_Products__by_Quantity_.png"
+  },
+  {
+    "title": "Least Selling Products (by Quantity, min. 5 transactions)",
+    "caption": "These are established but chronically slow-moving SKUs - strong candidates for markdown or delisting rather than routine reorder.",
+    "image": "10_Least_Selling_Products__by_Quantity__min__5_transa.png"
+  },
+  {
+    "title": "Highest Revenue Products",
+    "caption": "Revenue leaders don't fully overlap with quantity leaders - cakestands and bunting earn more per unit than cheap paper-craft items.",
+    "image": "11_Highest_Revenue_Products.png"
+  },
+  {
+    "title": "Lowest Revenue Products (min. 5 transactions)",
+    "caption": "These products sell reliably but generate negligible revenue - likely low-price add-on items; review whether they're worth the SKU/warehouse overhead.",
+    "image": "12_Lowest_Revenue_Products__min__5_transactions_.png"
+  },
+  {
+    "title": "Quantity Sold by Product (Distribution)",
+    "caption": "Product-level demand is heavily right-skewed - most SKUs sell modestly, and a small set of hits sell in the tens of thousands of units (trimmed to 95th percentile for readability).",
+    "image": "13_Quantity_Sold_by_Product__Distribution_.png"
+  },
+  {
+    "title": "Number of Transactions per Product (Top 15)",
+    "caption": "The most frequently ordered products are small, low-cost items bought often - a different pattern from the high single-order-value products above.",
+    "image": "14_Number_of_Transactions_per_Product__Top_15_.png"
+  },
+  {
+    "title": "Top 20 Products - Revenue vs Quantity",
+    "caption": "Revenue and quantity rank differently across the top 20 - some products earn through volume, others through higher unit price on fewer sales.",
+    "image": "15_Top_20_Products___Revenue_vs_Quantity.png"
+  },
+  {
+    "title": "Pareto Chart - Revenue Concentration (80/20 Analysis)",
+    "caption": "21.3% of the catalog (1,188 of 5,587 SKUs) generates 80% of revenue - a textbook Pareto pattern that should anchor inventory prioritization.",
+    "image": "16_Pareto_Chart___Revenue_Concentration__80_20_Analys.png"
+  },
+  {
+    "title": "Cancellation Value by Month",
+    "caption": "Cancellations run at roughly 7% of gross revenue every month with no single runaway month - this is steady operational leakage, not a one-time event.",
+    "image": "17_Cancellation_Value_by_Month.png"
+  }
+]

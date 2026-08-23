@@ -1,0 +1,9 @@
+{
+  "name": "retail-analytics-docx-builder",
+  "version": "1.0.0",
+  "description": "Builds the Word version of the static EDA report from chart images.",
+  "private": true,
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
